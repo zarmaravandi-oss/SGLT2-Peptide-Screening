@@ -57,5 +57,4 @@ If you use this code, please cite the associated research article:
 
 **GitHub:** https://github.com/zarmaravandi-oss/SGLT2-Peptide-Screening
 
-**Zenodo DOI:**  
-[10.5281/zenodo.20496637](https://doi.org/10.5281/zenodo.20496637)
+**Zenodo DOI:**  [10.5281/zenodo.20496637](https://doi.org/10.5281/zenodo.20496637)
